@@ -321,11 +321,12 @@
 // }
 
 // function onMouseMove()
-// {
 
-// }
+// add changes
+// no changes
 
-       
+// rajraja
+
 //form events                onfocus onsubmit onblur onchange  
 // addEventListener
 
