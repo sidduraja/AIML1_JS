@@ -322,7 +322,7 @@
 
 // function onMouseMove()
 // {
-//    console.log("On Mouse Move");
+
 // }
 
 //keyboard events           onkeydown onkeyUp onkeypress
