@@ -295,7 +295,7 @@
 
 // //node.remove()   removes the node
 
-// function practice()
+
 // {
 //     document.open();
 //     document.write("<h1>PRACTICE</h1>");
