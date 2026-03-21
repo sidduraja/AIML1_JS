@@ -325,7 +325,7 @@
 
 // }
 
-        onkeydown onkeyUp onkeypress
+       
 //form events                onfocus onsubmit onblur onchange  
 // addEventListener
 
