@@ -319,15 +319,10 @@
 // {
 //    console.log("On Mouse Up");
 // }
-
+// function onMouseEnter()
 // function onMouseMove()
 
-// add changes
-// no changes
-
-// rajraja
-
-//form events                onfocus onsubmit onblur onchange  
+          
 // addEventListener
 
 const x=document.querySelector("input");
